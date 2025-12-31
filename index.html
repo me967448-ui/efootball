@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>eFootball</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      background: url('background.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header, section, footer {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px;
+    }
+
+    header {
+      text-align: center;
+      box-shadow: 0 5px 15px black;
+    }
+
+    header h1 {
+      color: #00ffcc;
+      font-size: 50px;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: 0.3s;
+      background: rgba(0,0,0,0.5);
+    }
+
+    nav a:hover {
+      background: #00ffcc;
+      color: black;
+    }
+
+    section h2 {
+      color: #00ffcc;
+      font-size: 35px;
+      margin-bottom: 20px;
+    }
+
+    section img {
+      width: 150px;
+      border-radius: 10px;
+      margin: 10px;
+      box-shadow: 0 0 15px black;
+    }
+
+    p {
+      max-width: 800px;
+      margin: 0 auto 20px auto;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      padding: 15px 30px;
+      background: #00ffcc;
+      color: black;
+      font-weight: bold;
+      border-radius: 10px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: #00e6b8;
+      transform: scale(1.05);
+    }
+
+    iframe {
+      width: 80%;
+      max-width: 800px;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 20px black;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      margin: 10px;
+      padding: 15px;
+      border-radius: 10px;
+      width: 200px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: rgba(0,255,204,0.3);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header>
+    <h1>eFootball</h1>
+  </header>
+
+  <!-- قائمة التنقل -->
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#news">الأخبار</a>
+    <a href="#teams">الفرق واللاعبين</a>
+    <a href="#tournaments">البطولات</a>
+    <a href="#videos">فيديوهات</a>
+    <a href="#download">تحميل اللعبة</a>
+  </nav>
+
+  <!-- الرئيسية -->
+  <section id="home">
+    <h2>مرحبًا بك في eFootball</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/en/1/12/EFootball_Logo.png" alt="eFootball Logo">
+    <p>eFootball هي لعبة كرة قدم حديثة تتيح لك اللعب ضد أصدقائك أو لاعبين من حول العالم. اختر فريقك المفضل وابدأ التحدي الآن!</p>
+  </section>
+
+  <!-- الأخبار -->
+  <section id="news">
+    <h2>آخر الأخبار</h2>
+    <p>تحديث الموسم الجديد وصل! الآن يمكنك اللعب مع الفرق الأوروبية الكبيرة مثل برشلونة، ريال مدريد، ومانشستر يونايتد.</p>
+    <p>تم إضافة طور المنافسات العالمية عبر الإنترنت لتحدي لاعبين من كل أنحاء العالم.</p>
+  </section>
+
+  <section id="teams">
+  <h2>الفرق واللاعبين</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="barcelona.png" alt="برشلونة">
+      <h3>برشلونة</h3>
+      <p>ميسي, بوسكيتس, دي يونغ</p>
+    </div>
+    <div class="card">
+      <img src="manutd.png" alt="مانشستر يونايتد">
+      <h3>مانشستر يونايتد</h3>
+      <p>رونالدو, برونو فرنانديز, رامسدن</p>
+    </div>
+    <div class="card">
+      <img src="juventus.png" alt="يوفنتوس">
+      <h3>يوفنتوس</h3>
+      <p>ديبالا, كيليني, كييزا</p>
+    </div>
+    <div class="card">
+      <img src="realmadrid.png" alt="ريال مدريد">
+      <h3>ريال مدريد</h3>
+      <p>مودريتش, بنزيمة, كروس</p>
+    </div>
+  </div>
+</section>
+
+  <!-- البطولات -->
+  <section id="tournaments">
+    <h2>البطولات الرسمية</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>الدوري الإسباني</h3>
+        <p>برشلونة, ريال مدريد, أتلتيكو مدريد</p>
+      </div>
+      <div class="card">
+        <h3>الدوري الإنجليزي</h3>
+        <p>مانشستر يونايتد, ليفربول, تشيلسي</p>
+      </div>
+      <div class="card">
+        <h3>الدوري الإيطالي</h3>
+        <p>يوفنتوس, إنتر ميلان, ميلان</p>
+      </div>
+      <div class="card">
+        <h3>دوري أبطال أوروبا</h3>
+        <p>أكبر الفرق الأوروبية تتنافس هنا</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفيديوهات -->
+  <section id="videos">
+    <h2>فيديوهات</h2>
+    <iframe src="https://www.youtube.com/embed/nR2UwgGANjs" title="فيديو eFootball" allowfullscreen></iframe>
+    <p>شاهد فيديوهات اللعبة من يوتيوب.</p>
+  </section>
+
+  <!-- تحميل اللعبة -->
+  <section id="download">
+    <h2>تحميل اللعبة</h2>
+    <a class="button" href="https://store.steampowered.com/app/1665460/eFootball/" target="_blank">تحميل الآن</a>
+    <p>اضغط على الزر للذهاب إلى صفحة اللعبة على Steam.</p>
+  </section>
+
+  <!-- الفوتر -->
+  <footer>
+    <p>حقوق النشر © 2025 eFootball | تصميم موقع محمد</p>
+  </footer>
+
+</body>
+</html>
